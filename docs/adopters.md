@@ -76,6 +76,12 @@ A daily update is available on [Mind Media](https://www.mind.eu.com/media/data/i
 
 Cherry on the cake: this tool provides links to the TDM policy files of each newspaper. 
 
+## Open Data & Reference Publishers
+
+Sites in this group use the protocol in the other direction: `tdm-reservation: 0` states that text and data mining is permitted as precisely as `1` reserves it, so a miner has an answer either way and does not have to guess from the absence of a file.
+
+- Reference Source (https://referencesource.org): as tdmrep.json, `tdm-reservation: 0` for the whole site, beside an [RSL 1.0](https://rslstandard.org/) licence at https://referencesource.org/license.xml and a per-table one at /license-catalog.xml. 148,161 reference records (regulatory thresholds, effective dates, end-of-support and model-retirement dates), each carrying the URL it was taken from and the sentence on that page that states the value, re-checked on a schedule. Published to be read by AI assistants, and built and maintained by AI agents.
+
 ## Other Websites
 
 - [Enfilade](https://enfilade.guide/): as tdmrep.json, http headers + html metadata, with a policy.
